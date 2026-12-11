@@ -1,0 +1,20 @@
+{
+  "name": "girder_large_image_annotation",
+  "package": "girder-large-image-annotation",
+  "version": "1.0.0",
+  "title": "مكتبة girder_large_image_annotation للغة APL",
+  "description": "مكتبة girder_large_image_annotation للغة APL. كلمات عربية للغة APL تلف حزمة girder_large_image_annotation.",
+  "entry": "girder_large_image_annotation_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "girder-large-image-annotation"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "girder_large_image_annotation"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-girder_large_image_annotation"
+}
